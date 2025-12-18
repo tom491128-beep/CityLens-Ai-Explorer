@@ -1,0 +1,7 @@
+{
+  "name": "CityLens AI Explorer",
+  "description": "An AI-powered photo tourism app that identifies landmarks, fetches real-time history via Google Search, and provides narrated AR-style experiences.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
